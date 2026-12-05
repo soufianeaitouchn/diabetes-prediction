@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+
+# Data and models (share large files another way)
+data/raw/
+*.pkl
+*.joblib
+*.h5
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
