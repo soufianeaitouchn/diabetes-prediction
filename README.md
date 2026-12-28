@@ -4,7 +4,8 @@ A machine learning project to predict whether a patient has diabetes from medica
 
 ## Team
 - Soufiane Ait Ouchn
-- Add your names here
+- Mohamed Nezhari
+- Abdelouafi E-raqui
 
 ## Project structure
 - `data/` – datasets (put the CSV here; `data/raw/` is not committed)
