@@ -6,10 +6,9 @@
 
 | # | Task | Who | Wait for |
 |---|------|-----|----------|
-| 1 | Choose the target: 3 classes (no diabetes / prediabetes / diabetes) or 2 (no / yes) | Everyone | – |
 | 2 | Load the data and check it: shape, types, missing values, duplicates | Soufiane | – |
 | 3 | Make the charts: target balance, distributions, correlation matrix | Mohamed | 2 |
-| 4 | Choose the variables, clean the data, split into train and test | Soufiane | 1, 3 |
+| 4 | Choose the variables, clean the data, split into train and test | Soufiane | 3 |
 | 5 | Train and compare several classifiers with cross-validation | Abdelouafi | 4 |
 | 6 | Evaluate: confusion matrix, recall, precision, F1, ROC-AUC | Abdelouafi | 5 |
 | 7 | Choose the best model and save it in `models/` | Abdelouafi | 6 |
@@ -29,6 +28,7 @@
 | – | Create the GitHub repo | Soufiane |
 | – | Add the project structure and starter notebook | Soufiane |
 | – | Add the dataset (BRFSS 2015) | Soufiane |
+| 1 | Choose the target: 2 classes, 0 = no diabetes, 1 = diabetes (prediabetes rows removed) | Everyone |
 
 ## How to use it
 
