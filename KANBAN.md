@@ -10,7 +10,7 @@
 | 5 | Entraîner et comparer plusieurs classifieurs avec la validation croisée | Abdelouafi | 4 |
 | 6 | Évaluer : matrice de confusion, rappel, précision, F1, ROC-AUC | Abdelouafi | 5 |
 | 7 | Choisir le meilleur modèle et le sauvegarder dans `models/` | Abdelouafi | 6 |
-| 8 | Créer l'application Streamlit `app.py` (ajouter `streamlit` à `requirements.txt`) | Mohamed | 4 pour commencer, 7 pour finir |
+| 8 | Créer l'application Streamlit `app.py` (ajouter `streamlit` à `requirements.txt`) | Soufiane | 4 pour commencer, 7 pour finir |
 | 9 | Tester l'application avec plusieurs profils de patients et faire des captures d'écran | Soufiane | 8 |
 | 10 | Mettre à jour le README : comment lancer le projet, tableau des résultats | Soufiane | 7 |
 
