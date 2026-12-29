@@ -5,7 +5,7 @@ Un projet de machine learning pour prédire si une personne est diabétique à p
 ## Équipe
 - Soufiane Ait Ouchn
 - Mohamed Nezhari
-- Abdelouafi E-raqui
+- Abdelouafi Er-raqui
 
 ## Structure du projet
 
