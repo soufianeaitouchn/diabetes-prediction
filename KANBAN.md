@@ -6,7 +6,7 @@
 
 | N° | Tâche | Qui | Après |
 |---|------|-----|----------|
-| 4 | Choisir les variables, nettoyer les données, séparer en entraînement et test | Soufiane | 3 |
+| 4 | Choisir les variables, nettoyer les données, séparer en entraînement et test | Mohamed | 3 |
 | 5 | Entraîner et comparer plusieurs classifieurs avec la validation croisée | Abdelouafi | 4 |
 | 6 | Évaluer : matrice de confusion, rappel, précision, F1, ROC-AUC | Abdelouafi | 5 |
 | 7 | Choisir le meilleur modèle et le sauvegarder dans `models/` | Abdelouafi | 6 |
