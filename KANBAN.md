@@ -6,7 +6,6 @@
 
 | # | Task | Who | Wait for |
 |---|------|-----|----------|
-| 2 | Load the data and check it: shape, types, missing values, duplicates | Soufiane | – |
 | 3 | Make the charts: target balance, distributions, correlation matrix | Mohamed | 2 |
 | 4 | Choose the variables, clean the data, split into train and test | Soufiane | 3 |
 | 5 | Train and compare several classifiers with cross-validation | Abdelouafi | 4 |
@@ -29,6 +28,7 @@
 | – | Add the project structure and starter notebook | Soufiane |
 | – | Add the dataset (BRFSS 2015) | Soufiane |
 | 1 | Choose the target: 2 classes, 0 = no diabetes, 1 = diabetes (prediabetes rows removed) | Everyone |
+| 2 | Load the data and check it: shape, types, missing values, duplicates | Soufiane |
 
 ## How to use it
 
