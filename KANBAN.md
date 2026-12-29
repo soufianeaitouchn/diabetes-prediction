@@ -6,7 +6,6 @@
 
 | N° | Tâche | Qui | Après |
 |---|------|-----|----------|
-| 4 | Choisir les variables, nettoyer les données, séparer en entraînement et test | Mohamed | 3 |
 | 5 | Entraîner et comparer plusieurs classifieurs avec la validation croisée | Abdelouafi | 4 |
 | 6 | Évaluer : matrice de confusion, rappel, précision, F1, ROC-AUC | Abdelouafi | 5 |
 | 7 | Choisir le meilleur modèle et le sauvegarder dans `models/` | Abdelouafi | 6 |
@@ -29,6 +28,7 @@
 | 1 | Choisir la cible : 2 classes, 0 = pas de diabète, 1 = diabète (lignes de prédiabète supprimées) | Tous |
 | 2 | Charger et vérifier les données : dimensions, types, valeurs manquantes, doublons | Soufiane |
 | 3 | Faire les graphiques : équilibre de la cible, distributions, matrice de corrélation | Mohamed |
+| 4 | Choisir les variables, nettoyer les données, séparer en entraînement et test | Mohamed |
 
 ## Comment l'utiliser
 
